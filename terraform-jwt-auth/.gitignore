@@ -1,0 +1,7 @@
+terraform.tfplan
+terraform.tfstate
+terraform.tfstate*
+.terraform/
+.terraform*
+keys/*
+!keys/*.pub
